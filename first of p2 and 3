@@ -1,0 +1,55 @@
+
+        /* data types */
+
+        /* numbers */
+
+        // mainly used
+        int aNumber = 42;   //Integer (or Whole number) [-2.147.483.648 tot 2.147.483.648]
+        float aFloatingNumber = 13.37f;  //floating point number [7 decimal point precision]
+        double aDoubleNumber = 420.0005; //Double number [15 decimal point precision]
+        //1.412 * 1^4 = 14120
+
+        // Sometimes used
+        byte aTinyNumber = 100;     // one byte (or 8 bits) stores numbers from [-128 tot 127]
+        short aSmallNumber = 30000;  // short stores numbers from [-32,768 tot 32,767]
+        long aLongNUmber = 50000000;    // Long (for really long numbers) [-9.223.372.036.854.775.808
+        // to 9.223.372.036.854.775.808]
+        /* Booleans (Logic) */
+
+        boolean greatVideos = true; // store either true (1) or fals (0)
+        boolean isThisHtml = false;
+
+        /* Character & Strings */
+        char aSIngleCharacter = 'A'; // Stores a single character. can also include
+        //special characters like commas, dashes etc.
+
+        String message = "Hello wolrd"; //store a sequence of characters
+        String test = null; // null is not 0, but literally empty. has no value!
+
+
+   public class Main {
+       public static void main(String[] args) {
+           /* HOW TO READ CODE / java Syntax */
+
+           // Code is read from top to bottom
+
+           // this is a single line comment
+
+           /*
+           T
+           this is a multi line comment!
+
+            */
+
+           // declaring a variable | Note taht all lines end with a semi-colon (;)
+           int i;
+
+           //assigning a variable
+           i= 30;
+
+           // Declaring and assigning (initializing)
+           int x = 10;
+
+           // acces variables/method of objects
+           String s = "Hello world";
+           s.length();
